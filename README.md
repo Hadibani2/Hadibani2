@@ -7,7 +7,7 @@
 A passionate **Java developer** from **Iran**. Building things since **2024**.
 
 - 🌱 Currently learning **Java**
-- 📫 Reach me: **Hadibani** on Discord
+- 📫 Reach me: **Hadibani2** on Discord
 - ⚡ Fun fact: **I started development in 2024**
 
 ---
